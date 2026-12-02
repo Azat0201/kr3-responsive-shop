@@ -1,6 +1,9 @@
 # Системные файлы
 .DS_Store
 Thumbs.db
+dist
+.vite
+node_modules
 
 # Настройки редактора
 .vscode/
