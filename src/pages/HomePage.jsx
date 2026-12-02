@@ -112,15 +112,15 @@ function HomePage({
               <picture>
                 <source
                   media="(min-width: 1200px)"
-                  srcSet="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=960&q=80"
+                  srcSet="./images/home-banner.jpeg"
                 />
                 <source
                   media="(min-width: 768px)"
-                  srcSet="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=768&q=80"
+                  srcSet="./images/home-banner.jpeg"
                 />
                 <img
                   className="hero__image"
-                  src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=640&q=80"
+                  src="./images/home-banner.jpeg"
                   alt="Современное игровое рабочее место с широкоформатным монитором и клавиатурой с подсветкой"
                   width="640"
                   height="440"

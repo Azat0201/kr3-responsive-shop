@@ -43,7 +43,7 @@ function AboutPage({ onNavigate }) {
 
         <div className="img-zoom-wrapper hero-image-card">
           <img
-            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80"
+            src="./images/about-banner.jpeg"
             alt="Демонстрационная зона компьютерной периферии и мониторов в шоуруме ShopProject"
             width="640"
             height="420"
